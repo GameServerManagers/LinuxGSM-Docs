@@ -40,3 +40,4 @@ The Valheim in-game browser can be slow, as a workaround you can directly connec
 
 - [Official Dedicated Server Guide](https://valheim.fandom.com/wiki/Valheim_Dedicated_Server)
 - [Adding admins to your Valheim server](https://nodecraft.com/support/games/valheim/adding-admins-to-your-valheim-server)
+- [Valheim item IDs](https://www.gameserverkings.com/knowledge-base/valheim/valheim-item-ids/)
