@@ -187,6 +187,26 @@ Error! App '<appid_number>' state is 0x6 after update job.
 
 {% file src="../.gitbook/assets/content_log_0x6-2 (1) (1).txt" %}
 
+### Error 0x26
+
+Steam could not download the depot manifest for the update. The `content_log.txt` shows that Steam failed to get a manifest request code with `Access Denied` and then canceled the update with `No connection`. Retry the update and check Steam connectivity. If the error persists, check that the depot and branch are available to the Steam account being used.
+
+```
+Error! App '2394010' state is 0x26 after update job.
+```
+
+| Reason | Failed to get manifest request code (Access Denied) / No connection |
+| --- | --- |
+| Hex | 0x26 |
+| Decimal/StateFlags | 38 (StateUpdateRequired + StateFullyInstalled + StateFilesMissing) |
+
+Reported with Palworld (app `2394010`). Relevant `content_log.txt` lines:
+
+```
+CDepotDownloadMgr::BYldRequestDepotManifest(App: 2394010, Depot: 2394012, Manifest: 7031055933861146620, branch: public): Failed to get manifest request code, 'Access Denied'
+AppID 2394010 update canceled : Failed downloading 1 manifests (No connection)
+```
+
 ### 0x3
 
 ```
